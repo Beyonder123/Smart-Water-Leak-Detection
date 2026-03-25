@@ -11,12 +11,11 @@ venv/
 
 # Environment variables
 .env
-
+.ipynb_checkpoints/
 # Streamlit cache
 .streamlit/
 
-# Model files (When you run ipynb file you get the .pkl file that you can use !!)
-*.pkl
+
 
 # VSCode / IDE
 .vscode/

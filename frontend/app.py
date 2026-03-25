@@ -14,16 +14,16 @@ from dotenv import load_dotenv
 
 # Load Models
 models = {
-    "Random Forest": joblib.load("random_forest_model.pkl"),
-    "Decision Tree": joblib.load("decision_tree_model.pkl"),
-    "Logistic Regression": joblib.load("logistic_regression_model.pkl"),
-    "SVM": joblib.load("svm_model.pkl")
+    "Random Forest": joblib.load("../ml_model/random_forest_model.pkl"),
+    "Decision Tree": joblib.load("../ml_model/decision_tree_model.pkl"),
+    "Logistic Regression": joblib.load("../ml_model/logistic_regression_model.pkl"),
+    "SVM": joblib.load("../ml_model/svm_model.pkl")
 }
 
 load_dotenv()
 
 groq_api_key = os.getenv("GROQ_API_KEY")
-AI_MODEL = os.getenv("AI_MODEL")
+AI_MODEL = os.getenv("AI_MODEL", "llama-3.1-8b-instant")
 
 # Initialize Groq client
 client = Groq(api_key=groq_api_key)
